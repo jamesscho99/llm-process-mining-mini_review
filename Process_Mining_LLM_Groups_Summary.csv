@@ -1,0 +1,102 @@
+﻿Paper ID,Title,Year,Authors,Journal / Conference,Category
+1,Event Log Extraction for Process Mining Using Large Language Models,2025,"Stein Dani, V.; Dees, M.; Leopold, H.; Busch, K.; Beerepoot, I.; van der Werf, J.M.E.M.; Reijers, H.A.","International Conference on Cooperative Information Systems 2024, pp. 56-72",LLMs for PM Data Preparation
+2,CSV-PM-LLM-Parsing: Automatic Ingestion of CSV Event Logs for Process Mining using LLMs,2024,"Berti, A.; van der Aalst, W.M.P.","BPM (Demos/Resources Forum)
+2024, pp. 131-135",LLMs for PM Data Preparation
+3,Turning Dialogues Into Event Data: Lessons From GPT-Based Recognition of Nursing Actions,2025,"Beerepoot, I.; Brinkkemper, S.; Huntink, E.; Duman, B.; Reijers, H.A.; Bleijenberg, N.","Journal of Biomedical Informatics, Vol. 172, 104957",LLMs for PM Data Preparation
+4,From Words to Workflows: Extracting Object-Centric Event Logs,2025,"Buss, A.; Kecht, C.; Kratsch, W.; Röglinger, M.; Sadeghianasl, S.; Wynn, M.T.","International Conference on Advanced Information Systems Engineering
+2025, pp. 37-44
+",LLMs for PM Data Preparation
+5,Enhancement of Low-Level Event Abstraction with Large Language Models,2024,"Brzychczy, E.; Kluza, K.; Szala, L.","International Conference on Business Process Management
+2024, pp. 209-220",LLMs for PM Data Preparation
+6,Multimodal Zero-Shot Activity Recognition for Process Mining of Robotic Systems,2025,"Corradini, F.; Pettinari, S.; Barbara, B.; Rossi, L.; Sampaolo, M.","International Conference on Business Process management 
+2025, pp. 263-275",LLMs for PM Data Preparation
+7,AI-Enhanced Business Process Automation: A Case Study in the Insurance Domain Using Object-Centric Process Mining,2025,"Khayatbashi, S.; Sjölind, V.; Granåker, A.; Jalali, A.","International Conference on Business Process Modeling, Development and Support 
+2025, pp. 3-18",LLMs for PM Data Preparation
+8,An Expert-Validated LLM Framework for Transforming Legal Procurement Texts into Actionable Data,2025,"Spada, I.; Nai, R.; Audrito, D.; Trifiletti, V.S.M.; Sulis, E.","FRONTIERS IN ARTIFICIAL INTELLIGENCE AND APPLICATIONS
+416, 356-363.",LLMs for PM Data Preparation
+9,"Process Mining Techniques Utilizing ChatGPT:
+A Comparative Analysis with Disco Software on
+Call Center Log Data",2024,"Arpasat, P.; Premchaiswadi, W.","2024 22nd International Conference on ICT and Knowledge Engineering (ICT&KE). IEEE
+2024",LLMs for PM Data Preparation
+10,Applying Text-to-SQL in Process Mining: Leveraging Natural Language for Data Insights,2025,"Yamate, B.Y.; Neubauer, T.R.; Fantinato, M.; Peres, S.M.","World Conference on Information Systems and Technologies 
+2025, pp. 191-203",LLMs for PM Data Preparation
+11,LLMs and Process Mining: Challenges in RPA,2024,"Fani Sani, M.; Sroka, M.; Burattin, A.","International Conference on Process Mining
+2024, pp. 379-391",LLMs for PM Data Preparation
+12,An In-Context Foundation Model for Predictive Process Monitoring on Event Logs,2026,"Berti, A.; van der Aalst, W.M.P.","IEEE Access
+2026","LLMs for Core PM Analytics 
+ - Predictive and Anomaly Analytics"
+13,Enhancing Predictive Process Monitoring on Small-Scale Event Logs Using LLMs,2025,"Padella, A.; Frazzetto, P.; Navarin, N.; de Leoni, M.","International Conference on Business Process Management 
+2025, pp. 274-290","LLMs for Core PM Analytics 
+ - Predictive and Anomaly Analytics"
+14,LUPIN: A LLM Approach for Activity Suffix Prediction in Business Process Event Logs,2024,"Pasquadibisceglie, V.; Appice, A.; Malerba, D.","2024 6th international conference on process mining (ICPM)
+2024, pp. 1-8","LLMs for Core PM Analytics 
+ - Predictive and Anomaly Analytics"
+15,Checking Medical Process Conformance by Exploiting LLMs,2025,"Leonardi, G.; Montani, S.; Striani, M.","Applied Sciences, 
+15(18), 10184.","LLMs for Core PM Analytics 
+ - Conformance Checking"
+16,Surgery AI: Multimodal Process Mining and Mixed Reality for Real-time Surgical Conformance Checking and Guidance,2025,"Gavric, A.; Bork, D.; Proper, H.A.","ZEUS 2025, 48.","LLMs for Core PM Analytics 
+ - Conformance Checking"
+17,Detecting Undesired Process Behavior by Means of Retrieval Augmented Generation,2025,"Grohs, M.; Rebmann, A.; Rehse, J.-R.","International Conference on Business Process Management 
+2025, pp. 183-203","LLMs for Core PM Analytics
+- Conformance Checking"
+18,Unlocking Sustainability Compliance: Characterizing the EU Taxonomy for Business Process Management,2024,"Klessascheck, F.; Fahrenkrog-Petersen, S.A.; Mendling, J.; Pufahl, L.","International Conference on Enterprise Design, Operations, and Computing
+2024, pp. 339-359","LLMs for Core PM Analytics
+- Conformance Checking"
+19,LLM-Driven Knowledge Extraction in Temporal and Description Logics,2024,"Duranti, D.; Giorgini, P.; Mazzullo, A.; Robol, M.; Roveri, M.","International conference on knowledge engineering and knowledge management
+2024, pp. 190-208","LLMs for Core PM Analytics
+- Conformance Checking"
+20,ProM-Ex: An Explainable Framework for Anomaly Detection in Process Mining Using Large Language Models,2024,"Tripathi, A.; Jadhav, S.; Singh, S.; Nandan, S.K.; Vyas, R.; Vyas, O.P.","2024 IEEE 8th international conference on information and communication technology (CICT)
+2024, pp. 1-6","LLMs for Core PM Analytics 
+ - Predictive and Anomaly Analytics"
+21,MALL: A Mamba-Based Autoencoder Enhanced by an LLM for Multi-Perspective Business Process Anomaly Detection,2025,"Pei, Z.; Li, G.","International Conference on Service-Oriented Computing 
+2025, pp. 353-361","LLMs for Core PM Analytics 
+ - Predictive and Anomaly Analytics"
+22,An Adaptive Multi-Agent Framework for Semantic-Aware Process Mining,2025,"Su, X.; Liang, B.; Li, Z.; Dong, Y.; Wang, J.; Chen, F.","Computers, 14(11), 481","LLMs for Core PM Analytics 
+ - Predictive and Anomaly Analytics"
+23,An LLM-Based Q&A Natural Language Interface to Process Mining,2024,"Barbieri, L.; Stroeh, K.; Madeira, E.R.M.; van der Aalst, W.M.P.","International Conference on Process Mining
+2024 pp. 5-17",LLMs for PM Interaction and Accessibility
+24,Process Copilots: Scaling Process Mining Through Conversational Interfaces,2025,"Ullrich, C.; Lata, T.; Seeliger, A.","BPM 2025 (Demo, CEUR)",LLMs for PM Interaction and Accessibility
+25,Building Process Mining Dashboards Manually or AI-assisted with Celonis Views,2024,"Ullrich, C.; Lata, T.; Benton, G.",ICPM Doctoral Consortium/Demo,LLMs for PM Interaction and Accessibility
+26,Enhancing Process Mining through LLMs: A User-Centric Approach,2024,"Vijay, V.; Jayaraman, M.; Khaleel, M.A.","2024 IEEE 8th International Conference on Information and Communication Technology (CICT) 
+2024, pp. 1-6",LLMs for PM Interaction and Accessibility
+27,"Abstractions, Scenarios, and Prompt Definitions for Process Mining with LLMs: A Case Study",2023,"Berti, A.; Schuster, D.; van der Aalst, W.M.P.","International conference on business process management
+2023 pp. 427-439",LLMs for PM Interaction and Accessibility
+28,From Data to Actionable Insights: Utilizing AI and Process Mining in Manufacturing Processes,2024,"Jessen, U.; Schroth, L.; Mühllechner, M.","International Conference on Business Process Management 
+2024 pp. 462-471",LLMs for PM Interaction and Accessibility
+29,Bridging Domain Knowledge and Process Discovery Using Large Language Models,2024,"Norouzifar, A.; Kourani, H.; Dees, M.; van der Aalst, W.M.P.","International Conference on Business Process Management 
+2024, pp. 44-56","LLMs for Core PM Analytics 
+ - Process Discovery"
+30,Business Process Discovery Through Agentic Generative AI,2025,"Lindenberg, P.; Kumara, I.; Owotogbe, J.; Van den Heuvel, W.-J.; Tamburri, D.A.","International Conference on Service-Oriented Computing 
+2025, pp. 253-267","LLMs for Core PM Analytics 
+ - Process Discovery"
+31,Providing Domain Knowledge for Process Mining with ReWOO-Based Agents,2024,"Vogt, M.W.; van der Putten, P.; Reijers, H.A.","International conference on process mining 
+2024, pp. 663-676","LLMs for Core PM Analytics 
+ - Process Discovery"
+32,IPMD: Intentional Process Model Discovery from Event Logs,2024,"Elali, R.; Kornyshova, E.; Deneckère, R.; Salinesi, C.","International Conference on Research Challenges in Information Science
+2024, pp. 38-46","LLMs for Core PM Analytics 
+ - Process Discovery"
+33,Leveraging LLMs to Discover Causal Dependencies: A Case Study on a University Program,2025,"Diamantini, C.; Gobbi, C.; Mele, A.; Potena, D.; Rossetti, C.","International Conference on Advanced Information Systems Engineering 
+2024, pp. 237-248","LLMs for Core PM Analytics 
+ - Process Discovery"
+34,Extracting declarative constraints for process modeling from natural language descriptions with large language models,2026,"Park, G.; Kofferath, J.; Cho, M.","Decision Support Systems
+Volume 203, 114627","LLMs for Core PM Analytics 
+ - Process Discovery"
+35,PM-LLM-Benchmark: Evaluating Large Language Models on Process Mining Tasks,2024,"Berti, A.; Kourani, H.; van der Aalst, W.M.P.","International Conference on Process Mining 
+2024, pp. 610-623","LLMs for Core PM Analytics 
+ - Evaluation / Benchmark"
+36,Evaluating the Ability of LLMs to Solve Semantics-Aware Process Mining Tasks,2024,"Rebmann, A.; Schmidt, F.D.; Glavaš, G.; van der Aa, H.","2024 6th International conference on process mining (ICPM) 
+2024, pp. 9-16","LLMs for Core PM Analytics 
+ - Semantic Process mining"
+37,"Evaluating Large Language Models in Process Mining: Capabilities, Benchmarks, and Evaluation Strategies",2024,"Berti, A.; Kourani, H.; Häfke, H.; Li, C.-Y.; Schuster, D.","International conference on business process modeling, development and support 
+2024 pp. 13-21","LLMs for Core PM Analytics 
+ - Evaluation / Benchmark"
+38,LLMs that Understand Processes: Instruction-tuning for Semantics-Aware Process Mining,2025,"Pyrih, V.; Rebmann, A.; van der Aa, H.","2025 7th International Conference on Process Mining (ICPM)
+2025, pp. 1-8","LLMs for Core PM Analytics
+- Semantic Process mining"
+39,COMPASS: A Process Mining-based Methodology for Prompt Optimization of Large Language Model Agents,2025,"Dorsch, R.; Henselmann, D.; Harth, A.","CAiSE 2025 (HybridAIMS/CAI Workshop, CEUR)",PM for LLM Analysis
+40,Skill Learning Using Process Mining for Large Language Model Plan Generation,2025,"Redis, A.C.; Fani Sani, M.F.; Zarrin, B.; Burattin, A.","International Conference on Process Mining 
+2024 pp. 650-662",PM for LLM Analysis
+41,Mining Epistemic Actions of Programming Problem Solving with Chat-GPT,2024,"Majumdar, R.; Prasad, P.; Sane, A.","Proceedings of the 17th International Conference on Educational Data Mining 
+2024, pp. 628-633",PM for LLM Analysis
+42,Preparing preservice teachers for generative AI in lesson planning: a process mining study of AI mindset and tool-only training,2025,"Tran, P.T.H.; Huynh, L.; Bien, T.-A.; Dang, B.; Nguyen, A.","Journal of Digital Learning in Teacher Education, 
+2025, pp. 1-15",PM for LLM Analysis
